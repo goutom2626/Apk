@@ -1,0 +1,6 @@
+{
+  "name": "হাওলাত হিসাব",
+  "description": "কাউকে হাওলাত দেওয়া, ফেরত পাওয়া এবং বকেয়া টাকার সহজ হিসাব, মেয়াদোত্তীর্ণ রিমাইন্ডার, PDF/CSV রিপোর্ট ও ক্লাউড ব্যাকআপ অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

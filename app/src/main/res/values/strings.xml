@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">হাওলাত হিসাব</string>
+    <string name="app_tagline">সহজ হাওলাত ও বকেয়া খাতা</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">ড্যাশবোর্ড</string>
+    <string name="nav_people">ব্যক্তি</string>
+    <string name="nav_history">হিস্ট্রি</string>
+    <string name="nav_reports">রিপোর্ট</string>
+
+    <!-- Dashboard -->
+    <string name="total_receivable_title">মোট বকেয়া (পাবে টাকা)</string>
+    <string name="total_given_title">মোট হাওলাত দেওয়া</string>
+    <string name="total_returned_title">মোট ফেরত এসেছে</string>
+    <string name="total_borrowed_title">মোট নেওয়া</string>
+    <string name="total_payable_title">আপনাকে দিতে হবে</string>
+    <string name="overdue_section_title">তাগাদা ও মেয়াদোত্তীর্ণ</string>
+    <string name="quick_actions_title">দ্রুত কাজ</string>
+    <string name="recent_transactions_title">সাম্প্রতিক লেনদেন</string>
+    <string name="see_all">সব দেখুন</string>
+
+    <!-- Actions -->
+    <string name="action_add_entry">নতুন হিসাব</string>
+    <string name="action_give_loan">হাওলাত দিন</string>
+    <string name="action_receive_payment">ফেরত নিন</string>
+    <string name="action_borrow">নেওয়া লিখুন</string>
+    <string name="action_view_reports">রিপোর্ট</string>
+    <string name="action_send_reminder">তাগাদা পাঠান</string>
+    <string name="action_call">কল করুন</string>
+    <string name="action_save">সংরক্ষণ করুন</string>
+    <string name="action_update">আপডেট করুন</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_delete">মুছে ফেলুন</string>
+    <string name="action_edit">সম্পাদনা</string>
+
+    <!-- Empty states -->
+    <string name="empty_ledger_title">আপনার হিসাবের খাতা এখনো খালি</string>
+    <string name="empty_ledger_subtitle">কাউকে হাওলাত দেওয়া, ফেরত পাওয়া বা বকেয়া টাকা লিখে রাখা শুরু করুন।</string>
+    <string name="empty_ledger_cta">প্রথম হিসাব যোগ করুন</string>
+    <string name="empty_search_title">কোনো ফলাফল পাওয়া যায়নি</string>
+    <string name="empty_search_subtitle">অন্য নাম বা মোবাইল নম্বর দিয়ে খুঁজে দেখুন।</string>
+
+    <!-- Local Storage Notice -->
+    <string name="local_storage_notice">সব হিসাব আপনার ফোনেই নিরাপদে সংরক্ষিত আছে। ফোন বদলানোর আগে নিচের ব্যাকআপ ফাইল সংরক্ষণ করে রাখুন।</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_empty_ledger">খালি হিসাবের খাতার চিত্র</string>
+    <string name="cd_back">পিছনে যান</string>
+    <string name="cd_search">খুঁজুন</string>
+    <string name="cd_clear_search">সার্চ মুছুন</string>
+    <string name="cd_add_transaction">নতুন লেনদেন যোগ করুন</string>
+    <string name="cd_more_options">আরও অপশন</string>
+    <string name="cd_call_person">ফোন কল করুন</string>
+    <string name="cd_reminder_person">তাগাদা বার্তা পাঠান</string>
+    <string name="cd_calendar">তারিখ নির্বাচন করুন</string>
+    <string name="cd_close">বন্ধ করুন</string>
+</resources>
